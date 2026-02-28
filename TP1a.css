@@ -1,0 +1,94 @@
+/* Mise en page général */
+body {
+  width: 16cm; /* largeur exigée */
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5; /* couleur d'arrière-plan */
+  color: #000000; /* couleur du texte */
+  margin: auto;
+}
+
+
+h1 { 
+   background-color: #f5f5f5; /* couleur de fond */
+   padding: 10px;
+   margin-bottom: 5px;
+   text-align: center; /* CENTRAGE */
+}
+.prenom {
+   color: black; /* Prénom en noir */
+}
+
+.nom {
+   color: #ffcc00; /* Nom de famille en jaune */
+  font-weight: bold;
+}
+
+/* Titres de section */
+h2 {
+ background-color: blue;
+ color: yellow;
+ padding: 6px;
+ margin-top: 20 px; 
+ margin-bottom: 10 px;
+ font-weight: bold; /* gras */
+} 
+
+/* Titre/fonction sous le nom */
+.titre {
+  font-weight: bold; /* gras */
+  font-style: italic; /* italique */
+  margin-bottom: 20px;
+}
+
+/* Liste générales */
+ul {
+ margin-left: 20px;
+ margin-bottom: 15px;
+}
+
+/* Séparation entre expériences */
+.experience > li {
+    margin-bottom: 20px;
+}
+
+/* Années */
+.annee {
+    color: black;
+    font-weight: bold;
+    margin-right: 20px; /* espace contrôlé */
+    display: inline-block;
+}
+
+/* Entreprise */
+.entreprise {
+    left: 3.5cm; /* largeur exigée */
+    color: black; 
+    font-weight: bold;
+}
+
+/* Poste */
+.poste {
+    color: black;
+    font-style: italic;
+}
+
+/* Établissement */
+.etablissement {
+    left: 3.5cm; /* largeur exigée */ 
+    color: black; 
+    font-weight: bold;
+}
+
+/* Ville */
+.ville { 
+    left: 14 cm; /* largeur exigée */ 
+    color: black;
+    font-weight: bold;
+    float:right;
+}
+
+/* Centres d'intérêts et voyages */
+.interest li,
+.voyages li {
+    font-style: italic;
+}
